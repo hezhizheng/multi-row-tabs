@@ -32,7 +32,8 @@
   ],
   "browser_specific_settings": {
     "gecko": {
-      "id": "multi-row-tabs@hezhizheng.github.io"
+      "id": "multi-row-tabs@hezhizheng.github.io",
+      "data_collection_permissions": { "required": ["none"] }
     }
   }
 }
