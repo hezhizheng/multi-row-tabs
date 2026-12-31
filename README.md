@@ -4,7 +4,7 @@
 
 <h1 align="center">Multi-Row Tabs（多行平铺标签栏）</h1>
 
-一个 Chrome 浏览器扩展（Manifest V3），以**多行平铺**的方式展示当前窗口的所有标签页，采用**零侵入浮动模式**：不修改页面任何样式，兼容所有网站。
+一个浏览器标签栏扩展（Manifest V3，支持 Chrome / Edge / Firefox），以**多行平铺**的方式展示当前窗口的所有标签页，采用**零侵入浮动模式**：不修改页面任何样式，兼容所有网站。
 
 ![](https://cdn.jsdmirror.com/gh/hezhizheng/static-image-hosting@main/image-hosting/20260823002124_PGLZRWFBYIPURPTW.png)
 ## 视频演示
@@ -34,8 +34,19 @@ Chrome 扩展**无法修改浏览器原生标签栏**（标签栏属于浏览器
 
 ## 安装方法
 
-1. 打开 `chrome://extensions/`
-2. 开启右上角「开发者模式」
+### 1. Firefox
+
+1. 从 [Releases](https://github.com/hezhizheng/multi-row-tabs/releases/latest) 下载 `multi-row-tabs-*-firefox.xpi`（例如 `multi-row-tabs-1.0.0-firefox.xpi`）
+2. 把 `.xpi` 文件直接拖进 Firefox 窗口；或按 `Ctrl+Shift+A` 打开附加组件管理器 → 右上角齿轮 → 「从文件安装附加组件」
+3. 点击「添加」，权限确认时**保留「访问所有网站」的勾选**并允许（悬浮按钮需要注入到网页中，取消勾选将不会生效）
+4. 点击工具栏的扩展图标，在弹出面板中开启多行标签栏（若图标被折叠，可在工具栏右键 → 「自定义」中把它拖出来）
+
+> Firefox 版通过 AMO「自行托管」渠道签名，未在扩展商店公开上架，安装后永久生效、重启不丢。由于不经过商店分发，**不会自动更新**，发布新版本后重新下载 xpi 覆盖安装即可。
+
+### 2. Chrome / Edge（开发者模式加载）
+
+1. 打开 `chrome://extensions/`（Edge 为 `edge://extensions/`）
+2. 开启「开发者模式」
 3. 下载 [最新压缩包](https://github.com/hezhizheng/multi-row-tabs/archive/refs/heads/master.zip) 解压
 4. 点击「加载已解压的扩展程序」，选择本目录（`multi-row-tabs`）
 5. 工具栏出现扩展图标即安装成功
